@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAACrQAAAUQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAgQQRCAqJFIcrCyYAATYCJANIBCAFhCYHIAwHG4sIyC4G7Ib6IizCojUuLo7Hs7gQ24/yMR6+1sr3u/emZntCwBoVEdsdeyB0zogAuRgXllFxsdn/ybN+2lGTgZ2SGYCpOeqsdJL17gPvbY/gzf1f5l8YBDd2MiUW0W4yIv0PAA/7f+736ru/wzuEvvGnqLCqJVXbgAa24/Oowo2mmWA7o4lucN6Ew4oL6ddKYAwgyUIl1GqhGC8EijlSIbuJxk4I0YG+IFBsIUUZ2TrzHum2QjjiWHtDJqCmZciKXuKeTWWGkJVWDB0AdaOSRDlTJ52iPGOANMiKAPaypeMCVIcYINHlGYcV9+wEMMoCvvz3/wLWoWLNAkBe/WWQlqU1WCDwhEbCFIgs6fVSp3cjwH+ZbZEIYYoAWUgxwUalTaJKn5FOAaS/6GlkTJnrs0rmETDD36KqLSBRow5JRcPAys3Xl17Qo5y/l0usJ84647STjjviUMEzCNHXeKRJLmMJMBHEVYD4AjOAKQAkISRJ6aMKxDOou0vGpDXps9CEEj+tLCYjFLuIDaHdaOcA1n1mKfnQQiq5c2kJye1bxobuIpR2oYMDUm9iQxuJEo3eWcCiySXGKqlxfHAJaR/WRNvQwZKILmoHqURZPSvTvWt5AWHQ+eqemMh3oScaQZnSM7CFM1JYBGN6iTklPoAcv4iTTWDjWMNuNw/kazkuYmHWwdGItQeznauE9TBeOnZYY+5oFQOze+kJ1ovJHDFoGVTtNKNrcRFUGB2rq0gu0fiIXEk9mX7gAtZ3eDHp6HLKAM0Pov1HPrBLYq9p5wukjWwFDz2X83D19KPV9QW33gQnEMbvK3k7GnEgKyu8+SWs7xJ6OntUKpSxR/DKRI2WzhmRTdM1OO7BRbiPzaDD66fMvx9IOaPdvaD/wd7/e63n1JXAV9pxsq+xzdSj2lFRyC8r6mieCGkaHxjRuNXdnvHRWK6gryZriCFllMi25b9fUtAI5QchHNZOGWeH+kkjZcBfbK2sPoDvwg9WV1qL/ZSBjpmgtEvoGOxRyU5JZM6yhEJb+R+rOgq4E6xivmkyjJjojJGncwaZTD8n7kPY/9V/j3IrO1Xe3KBoGzUNGPyD1YyK8hp6LzQ+eSW76Mi4d8UJTcsmDOPth5d5DRktff4DbO7TWMjCTRkMQ2VVHaMX4mvR+QI6keFP+rastHx+ftr6czLaUGhPXX2TrlOTP2hpo8r9eVdz8kus6anJXQSNDBtsbGg19xpBf7C3pylyv2P/0emj8475SDp+wAH6o3n6slZ+kCI+n6bg461kNboAGpGfEEKUVLaqu/I2VLTzaPK8vBB5Q1U7lLT5D7KyHuTHn4a0DA2ViZPUsjAK+0Bal6Pt8yBI2zrT5rmUkQj+vzrnP+Db3IUj6WJrMz9/8WWkAepHs9gLgmzUwunUCOETJwGEV5uUeqFfQk6gtgR2gIDQhGt01GEYZFACsT8J8BUCk+ym9prqjMNlCY1Bsuh08ZnfWBzmeCdOap/F2TZbxR3LjIoHzEKIKktkqwVjTBNXap/F441RrucEKI6wsSBZ1XEjmRmo9NAw0NFzq6fhJuVEMrByaWJjZVNGysZMrZuGk4uh97syVStXrUrVylAmx2UOnTv9PPWkeCc68Nj3HyxjYzfO+RbrzXyVYSZTZws047hhppUzbRhpqNZmJDywoWfjnOUr3DPjZq/15qpQQccw+n0eSuVUbCwqTphoxRsLRag80/qpBkLn96K/BYwAAAA=) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="298" height="118" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>

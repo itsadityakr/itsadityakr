@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPsABAAAAAAB8QAAAOQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAXBEICoN4gx8LGAABNgIkAywEIAWEJgcgDAcbOwZRFNEk+yqBh6PWkSGiRGWqBp6EEwemgIFqtdpXWtvPuEK8wG08FPux3u4XRCUkhpBEE57o1glNGyFBp3LnKZ1nDQnxq/30BUlTt4iyUQVA9Yk3c7cpCFOtSlS7vYkt4zDkOMLA4jSQP7LLeWj3EfNiofR9AFWwikZo3aVi//sHNM7/wrK/P1UzlgZwPQx4MIThWDYtDe+2NCZ1W1Gr7dcuClULPsF6Ba1gHbu3WsYSRdorSbGSTMa5kwVaASE0CgG4JNBs9Jzc0un1M6pKeAUI0oJD+ffTMCVDG7H7eEXqvJLjYDjO2E5QVcDLgC5fS1RIZR7mP6vIm5oBNml7HGEvzkDSJGsDcqMD7k3S7alb4lnbILm7+0DO558xqWS0leh12OwNnfuB5HA8zSTXIfQqKoSMTgCBhKjzM3kI5H+QKNCrINCraA20a5Rqkw6EEhldoKfisXpODdcI6/cLuEaIVzqgBfSDRlzgAYOgF0C+kgOXLk00ZjiIJ5Ay4OIknIAiUXgcjhy/lxu6VcAUTEMUHhUDZmAqjsLRMVIH8Fru7ynTlE4e4bAXYGvhA269AyqiCa9RyyVQUxYqJTy8h2dtJxThsWXkvimbWEWgkX3kULtA7llE3N0BeYvyWo4BfYJbj4A8VN95Gtt9IrVWz8v/cpTq07sYFQSqqvIDT8C/9NRtpkR5c74Ugp8r26LqH9qmOLPynfUvUa9AWgbrGQRb7KyWGGgrqSlNl0AAUZajpuAe6OcRkpwXl1MZb2phZOhlHg1SbKcELXNP5UrZL0Lf8EZZkZx04yRwo3x8A7LCM4j4ghCae6XmgjqhV6ikIBfhyUnhxfv7BedH54KekNhWVd0mwstAJaAAoAYk1nauANgCSEOaWKqTA5CWdOuKG06SwP67WqB9auHr9RqB05/P/7c3k48r/Ba1BMEPjfNQ4OrN//pGSx7ik/F59TV+j/fxG/zok4AvELS41ehRfee8QqLFjUKUTfjsV4Mw6h9So89QWPQHpXkGVIadyrVZc4qgVT/UGn2GDq2af6NO1LGNpUyZC8KUCNneuEK+gLjkEocUUyij3WAZtukQSzheuRQtxDJkz5Y9u3YPI/Is+bsbN3bp0FjRxeXvTx5hE7+UlRbZs8MJeR5wd4UH69xTWMRlE+TAlAgwhd9qRUCICW3ftm2+kAhMWbbYWGo7rbttMV1VkI29Zg+EzvfxLh4AAAA=) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="298" height="118" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>

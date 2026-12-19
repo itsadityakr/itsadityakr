@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="1278" height="118" rx="16" fill="#F5F9FC" stroke="#D6E4EF" stroke-width="2"/>

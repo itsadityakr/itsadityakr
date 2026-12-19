@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARcABAAAAAACJAAAAQCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAXBEICoU8hE4LGgABNgIkAzAEIAWEJgcgDAcb7gYjEbZ7UbpG9hcHPBne6IxIxUoYXq1eNnWpAqwEjIS4f3Fq4IpI379z37sR4+Fjv//92vucdzGVpGbVpBESJBGJTGeIeNQv1ph/B/SyXOukT+Yqn6wcwIK5+e31Rw5762X5Wf0P4N84AFYPRbxEJw/srs0Orql3W4tVi894FNGcBbIWmfi8mxqwgAb6pgPBDbqbGMizPkqgPiAVQgqlUqioIwTqaq+9mDRl1iK1lVAFAnUNN0GOrO+8y39oj4aIRQtmdlb3b6leMSh27d24S20EwhJZa5+HqT29Sy7LV2rIC3kUM9n4WGNojCOpw1MM/4gZE3C5s4PFr//3Fb9iobO49PmI7Jnv0FmNEGpLNJfoLo9u3XYosP3Q+l3RSGiuVAgZjUEgISr5ilxG/g4SBZorBJorTUNDtaWKzibZZLu9Dlahs0k22m6vA1XV77574YmH7hcAgBBVGoH6oDXq4S1RB63RHJBCVokqKQSift2OrRrWbdqw5YD6tUH9UPcO5Mru17VA3YfpXR0Q9KOHh4FZ/Uf1umcGnweIFmCloW7C0P7+YnRATWYAfSELBuoDMeD8yr5lJWL081R90Js40wMBG2lPAXVnZfshAOLt5Qf2WXIFqyP0iKAix6waxVLVnKe9jMhjBkEUuxLZfHDg2IIJ9AcAf6gCK6I8PZmRpDIRyQUxM5ykKZx5F+U/+QLpP8UFLA1LoiS6T4AK6d5MJZ+4Ee9xtubSOMJ9Ypf4gIBLz7V6nI048L/OglDOd88fzBlFWpXw253eNWid1mO3vwm1qmsJnIyIEmU4nJWEkqyAKv9L+CEHf/2cB+aHJGESzSfYEUQqFJZIkQqTvwuIK0lobbFDRgj4EnmHVAY8U+UYrLX7n6ixIyn/zDpMjuHwcrINuDrEdU+TJHDrxu+phaU9+M7KW+Gwe8QqV6gjJmTKldL3ilqTX8an5tMUd9u3XSyps77Bqlkz5+1atkO/4z2fdOnypGf8teypBhX1mpYT68IscmDR1J4TyJHlz2UDbq5tNOq/od7iK7x/e+UxOP7dm7//sMC5svguVCQIvpMrl40wfqGN4KXq5zIrJM6kTqHN0tdxDU4kErwTqO9ibY8qe51WSNRzoRBlHbz6UvJDe6/5qbZX/MJIZ/ilntbxa7Q1hVfRXVe5oL6W/IraXvEbqa/ub9RYXSwwLpPyp+VFfzIWtCKxSLSoQIqCvD+WLqgz6cyiIJMMWZB8IZZJYwlLBDx+pRPLadjquZ1nKgTME/W4+f0rhZlsLf+WDJaAC8NYUwuQVm44SJfPxJHg2kH8UjGayc+yzuwZLmZxmLHsEzwSK0ZLgaVgJrVsVe1m3xiZ7fWUqyIEQJQ/C6fvlQMA) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="298" height="118" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>

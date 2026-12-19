@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAqAABAAAAAAFGgAAAohAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhyDIAZgP1NUQVRMAIFEEQgKmCSTHQtYAAE2AiQDgSwEIAWEJgcgDAcbcxBRVJLmRvZVAj0d8pYPoIVGpCzRCOU2Vi5+qgDfXBgfTyyjfp621ft/wMUZwgoULAxCZYYyahSrKBtEEBRRXMQcD3cb96ray0wJgPv5twqaQCSOEzBL59NNJ9JIPwowQV//F/r39/lu/tMiKOSAoriX2Zi4B941NoblPyxAJiBEXC2dvU26pahejGeQIu0Sjs/lUvp9QutV9fFohOlN4RCGLhQWZRFGgXCcNlVn1o7TjGUscz08gYxf1Wdf/bSAAAgBAABgfIgIIiGBJEqBpMmEZMuGIAAkKSnUNXdZQIAHAHZ3AQAgACQjG6y4OH/nCgdBLAPqDXTKgURJMKEA2g1vXYEwpOzm3QEkjiCeEnz3PUjfet+LnAYyfVZrVCaNwhEB1MbBkL9EbBdKAp64O4EAeJ/xvJsiwET4GrEb37guRoUSBAz8VZjTV3E0ji6cw+QPGtDVBOxQnY9cp5XxaPwsENwQUSDRQ8yInAqWVwfE3QXGYT84T1saLidmHTwAgGtIshl1AGJlKC6HIya3aEsAI2b3QrywA++AD/DpXAYAnenxaAHaUAMABvH67MipHW0AuAhyq5F//38V1A9EKjmg8/cGAM7jtwHI8aFF1GIAKYAKe+2nfWEEAH9AciAJ0JQNakRwKMEG4JaA4ngH4Es5/gcSSugxYCmQnucmAJSQ4xGQK6KkZ8Rq06FbHwsXNw+/gAURqwGAUlYmdek1CNOhQYuPI8DuX77xtfuVCrlMwudxOYNm2CxGCCBUGiABqRJsiFERr2reN81oCNIE+Rg+mq6uACPy0WvAjQAIn/b+QZ5NistJEovilYIcKjeLlInTSUlakjhDnKZOThKJqWy5sCBNmC0V8sSkWJgiFYqErtjzOiK23jeo7fs1II8HGdsAH3Zq+0RU9HqV4lOYIigeSZAY50bUeAuCRCJetOA8EXx1s56vp555qcw+yY+23j6VzEEOn3+vADB7DT5cr9qoQ4xQ/qg+LiFJTOjVd2aSUJpPRe97/6i3pRb0fWp1rzeD6KCzvvYaxD1IJAIyao2pqykKbS25K4Oc+hDAaUQqo6/atl+EyFgN0dkZosl5weIDQNH2KqNgmKL0NQChVE2z3SPI3yKw91Fc0iFkn1UnGKZiM9VlGRvFYxXD2yfC4aXVgyVj3PIkN2gxg6jtK8EUiKwZt7KkoSjAjhKP5BLewGEWzFaCpIgV2KXtpaQVRhASSt5cSob01uRSZxfUgjxb7UpLKf85JZmgXF4ESFHMUQeF8pbIcJSn4J3IJyicOSgM54xTQ2cHmedemj1CjVrtd+iGN8y+JR9pQXaKRwEVsj/yhgNu8j0sfSxaLKL5yHuGP4V+yC5EIrCEQttPhIRompoCKkS5XmGjzp+nxcbyDHLEJeythfQNPNeArZceoRyp19rAn4N960nQxW5lud1+7+QNebuo7f2TVxEHO9/WQ3S3o3WIRe6pMPkQMAmRHXIxQFSStfMAov4k2SrSUBkSwpo4PMJ8mLVfcnKD3OB8xCmn317kmo21aKujthuI1uXxZh9jdDbVscYJH2Nu9TKmCXaT8dD0El1PR2jaS282mlxeBrq/uKJHi7i3ucZHG0GUno9qMmd4T6d713DiNWGB8EdVTH9xXn0YjF+nmf9L3pJK3zqF/U97e+kTLX9pzxI5Hb/B5ViccrTEewVh/rL+E1Ayexm9s6muSe/0MuZWz426sR55/sA5Wk/XMTqa1jF1tBm63/6lPWConmpmazyzhvZIxtEI8y3NfMNEQK1zrrJqVMypG7RG/UOqoitWB9OsqaOh/jrDiLfSPLMegBFOuUBXjpUpDszY0m2pIwuDddXjszR8530g/G/4AS98H291DXX1z9rdR8tLatSlgz1rgu7VkQlPeMq2tOpMqaodas0b0zXplOxhxTuFxV2gWTVkComxplv61mfwCFcWrNCeQW/TZ2orgmUcHhmxgwrTdVpndDbGGo3Ok2hu8d48vXuwuGrNUFYzuy4yr1mSm3NNo3o9Z0r9GMGZt/ouLTtLUYq82dewPR2sZTLkmnXuzRa4/zXZ2McpBueczuT6ijbaSbdVVBgYJ2N4MT/nbdiXL23u6Wzpd86O+LlRra5c08o4oGvxQfbKkOy2axYhqu9Tqvt0d94UUpfk5udeEYJuxZqfoCshZAw/0mRExpCjTUZ7QCvc44jOo61c0h1hItB169trfunOv3PfddAdcp7eoBrvp43N+T8Qu5ND7DtnKrXCzsQYe0W5g47RDhhXRPyy3qHeoZ4hz5yrZL9M56+obNc5IK36sWLGLOMyf1CoNK/IcqKXsfFjQnt7R/e0xaMYnesnmrmiawsUymCuNMtqjneJRrs6+wKOGfD1OuzdCaeHTj9389xXQq8kMPQZIVDyL4c9Ns6qM1aUt+msnM2zGoZ3byuK+rqPl2ibdje8PcfdWgSX39r10rN7jnoyIpIGplnSEJnIOCB4CyzB+/9rjz9w5cppgbOD0Lv6yac/qnvK6JUK3Y6eg5aqqVlDW4uHNow1ss2bnW1nnqYNQaFWH20aa9isPMQwyxWmyggzELrotMzZs0LP7ZQEuJDL1GAa89Nw6OSW2zNOPaa6TfHc5dxlUMazOsW3cbq2csZW2aq1MPK37ljjnXxuqAi9kvOmpo2pc8BkwNXqXguBUnuwpibYzuSHPro2bfuNwcE6VlZWbTWUu9nWGn+gqsNvYM2matZsOKqqTfrpn7HNX2EaqmlqH2uTz2srjhaW9mk0rtKCs8uD2p78lvGG0c2ZwAzzuLrggoaInpWZHXVGnXWqvKVlslxvNda32FnZsgFf/fkF6ifgu+ltUTiKN+oqICJvTfIuG15DX1tdY10mNjT0n3TQpL7bZGqsivepajR9bK4faK1vBEd9f6QHe13XqF4xQPpMbmPuM6CdL0/h5FwBXXO0MLFhd73xdPWTD8IffLLRVF1MPnBwede9eQeNgYv1dfHYG5RHxR15eXco2JcB5yEBQJzS3LUUUBP6zl0A14mkCKEHA27w7F9eVjohqfktgvgSALzzdMU5x6O+Xvz5rxoyPEJ8/UtDBIDU+DPYjkcK1V8HkL5aGXbAMIc26IZcmJ5qFMEk11jMQORTu4BlR8zMYBxYUEInFIMCBlk1Y41YMECDBZhqd6r/s1T//JXuv88AvP1NgAAonQyB2xC3DEosl1Ni5/4oGg8AO/gwS0KkHk3CBHaSCHqHkngUnEl8WcyJcQrlZ0EAQmlT4nQ4kEQmJz9nApAABsyb4xLULswlwM/NzsNvmk9YB4+wJotc/IL26jYvaJ5ak3kBU2w8Fu3lz6rltDRcqExHIdrkmVJOsA7V2ZabVFskxzHrF1hoXLBqcSkGz2gF53IWATzj8JD3WcxqZ3i4qbzR0lHwiXQRRUt08rCFO16lfBCn+ZW9LJmk4d7e2cotzLV8iaWlCH3srodWTkjLu8hu844HAAAA) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="628" height="378" rx="16" fill="#F5F9FC" stroke="#D6E4EF" stroke-width="2"/>

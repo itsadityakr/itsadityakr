@@ -5,20 +5,20 @@
 @font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop 12s infinite both}
-.f{animation:fade 12s infinite both}
-.fl{transform-origin:center;animation:flip 12s infinite both}
-.dr{animation:drop 12s infinite both}
-.lt{animation:light 12s infinite both}
-.ty{transform-origin:right center;animation:type 12s infinite both}
-.sw{animation:sweep 12s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="1278" height="418" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>
@@ -2055,7 +2055,7 @@ text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 <rect x="1194" y="202" width="16" height="16" rx="3" fill="#113a55" class="p" style="animation-delay:0.79s"/>
 <rect x="1213.5" y="202" width="16" height="16" rx="3" fill="#131E29" class="p" style="animation-delay:0.98s"/>
 <defs><linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#DFF6FF" stop-opacity="0"/><stop offset=".5" stop-color="#DFF6FF" stop-opacity=".9"/><stop offset="1" stop-color="#DFF6FF" stop-opacity="0"/></linearGradient></defs>
-<rect class="sw" x="352" y="46" width="110" height="175.5" fill="url(#sweep)"/>
+<rect class="sw" x="352" y="46" width="110" height="175.5" fill="url(#sweep)" style="animation-delay:2.68s"/>
 <text x="492" y="273.5" font-size="27" font-weight="700" fill="#E6F0F8" text-anchor="start" class="f" style="animation-delay:1.6s">AI | Software Engineer</text>
 <text x="492" y="311.5" font-size="20" font-weight="400" fill="#8EA4B8" text-anchor="start" class="f" style="animation-delay:1.8s">perpetual beginner, out loud</text>
 <rect x="492" y="335.5" width="12" height="12" rx="3" fill="#38B6F4" class="p" style="animation-delay:2s"/>
