@@ -13,6 +13,11 @@ if (!token) {
   process.exit(0);
 }
 
+// Which kind of token this is (never the token itself), to explain the numbers in the log.
+const kind = token.startsWith('ghp_') ? 'classic' : token.startsWith('github_pat_') ? 'fine-grained' : token.startsWith('ghs_') ? 'built-in Actions' : 'other';
+const scopes = (await fetch('https://api.github.com/user', { headers: { Authorization: `bearer ${token}`, 'User-Agent': 'profile-cards' } })).headers.get('x-oauth-scopes');
+console.log(`Token: ${kind}${scopes != null ? `, scopes: ${scopes || '(none)'}` : ''}`);
+
 const query = `
 query ($login: String!, $after: String) {
   viewer { login }
