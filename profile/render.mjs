@@ -1,6 +1,6 @@
 // Draws every profile card as an animated SVG, in light and dark, into profile/cards/, and writes README.md.
 // Everything is made of squares, like the contribution graph. GitHub shows these as images, so each card
-// animates itself with CSS keyframes and loops: build, hold, clear, build again.
+// animates itself with CSS keyframes: it builds once when the page opens, then stays as it is.
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
@@ -57,7 +57,6 @@ const THEMES = {
   },
 };
 
-const PERIOD = 12; // seconds per build, hold, clear loop
 const FULL = 1280;
 const HALF = 630;
 
@@ -150,20 +149,20 @@ async function svg({ w, h, theme, title, body, sample = false }) {
 ${fonts.join('\n')}
 text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
 .p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
-.p{transform-origin:center;animation:pop ${PERIOD}s infinite both}
-.f{animation:fade ${PERIOD}s infinite both}
-.fl{transform-origin:center;animation:flip ${PERIOD}s infinite both}
-.dr{animation:drop ${PERIOD}s infinite both}
-.lt{animation:light ${PERIOD}s infinite both}
-.ty{transform-origin:right center;animation:type ${PERIOD}s infinite both}
-.sw{animation:sweep ${PERIOD}s infinite both}
-@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
-@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
-@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
-@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
-@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+.p{transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+.f{animation:fade .5s ease-out both}
+.fl{transform-origin:center;animation:flip .5s ease-out both}
+.dr{animation:drop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.lt{animation:light .35s ease-out both}
+.ty{transform-origin:right center;animation:type .6s steps(14,end) both}
+.sw{animation:sweep 1.4s ease-in-out both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}100%{opacity:1}}
+@keyframes type{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(0)}25%{opacity:.55}100%{opacity:0;transform:translateX(900px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
 </style>
 <rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="16" fill="${t.bg}" stroke="${t.border}" stroke-width="2"/>
@@ -286,7 +285,7 @@ async function header(theme, face) {
   }
   // A soft light passes over the name once it's lit.
   parts.push(`<defs><linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="${t.glow}" stop-opacity="0"/><stop offset=".5" stop-color="${t.glow}" stop-opacity=".9"/><stop offset="1" stop-color="${t.glow}" stop-opacity="0"/></linearGradient></defs>`);
-  parts.push(`<rect class="sw" x="${gx0 - 140}" y="${gy0}" width="110" height="${rows * cell}" fill="url(#sweep)"/>`);
+  parts.push(`<rect class="sw" x="${gx0 - 140}" y="${gy0}" width="110" height="${rows * cell}" fill="url(#sweep)" style="${d(1.1 + letterCols * 0.045)}"/>`);
 
   const ty = gy0 + rows * cell + 52;
   parts.push(text(gx0, ty, config.role, { size: 27, weight: 700, fill: t.text, cls: 'f', delay: 1.6 }));
@@ -455,39 +454,57 @@ function streak(theme) {
   const q = (p) => counts[Math.floor(p * (counts.length - 1))] || 1;
   const level = (n) => (n === 0 ? 0 : n <= q(0.25) ? 1 : n <= q(0.5) ? 2 : n <= q(0.75) ? 3 : 4);
 
-  const parts = [text(36, 50, 'contributions', { size: 21, weight: 700, fill: t.text, cls: 'f' })];
-  const c = 14.5, s = 11.5, x0 = 36, y0 = 92;
+  const parts = [text(36, 52, 'contributions', { size: 22, weight: 700, fill: t.text, cls: 'f' })];
+  // Less → more legend, top right.
+  const lx = FULL - 36 - 5 * 20 - 44;
+  parts.push(text(lx - 10, 51, 'less', { size: 14, fill: t.sub, anchor: 'end', cls: 'f' }));
+  t.sq.forEach((c, i) => parts.push(sq(lx + i * 20, 38, 15, c, { delay: 0.1 + i * 0.05, rx: 3 })));
+  parts.push(text(lx + 5 * 20 + 6, 51, 'more', { size: 14, fill: t.sub, cls: 'f' }));
+
+  // The year graph fills the card's width.
   const startDow = new Date(days[0].date + 'T00:00:00Z').getUTCDay();
+  const weeks = Math.ceil((days.length + startDow) / 7);
+  const c = (FULL - 72) / weeks, s = c * 0.78, x0 = 36, y0 = 104;
   const inLongest = (date) => longest.len && date >= longest.start && date <= longest.end;
-  let lit = 0;
-  const step = Math.min(0.09, 3 / Math.max(1, longest.len));
-  let lastMonth = -1;
+  const step = Math.min(0.09, 2 / Math.max(1, longest.len));
+  let lit = 0, lastMonth = -1, lastLabelCol = -9;
   days.forEach((day, i) => {
     const k = i + startDow, col = Math.floor(k / 7), row = k % 7;
     const x = x0 + col * c, y = y0 + row * c;
-    const month = new Date(day.date + 'T00:00:00Z').getUTCMonth();
-    if (row === 0 && month !== lastMonth && col < 51) {
-      parts.push(text(x, y0 - 12, new Date(day.date + 'T00:00:00Z').toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }), { size: 12, fill: t.faint, cls: 'f' }));
-      lastMonth = month;
+    const date = new Date(day.date + 'T00:00:00Z');
+    if (row === 0 && date.getUTCMonth() !== lastMonth) {
+      lastMonth = date.getUTCMonth();
+      if (col - lastLabelCol >= 3 && col < weeks - 2) {
+        parts.push(text(x, y0 - 14, date.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }), { size: 13, fill: t.sub, cls: 'f' }));
+        lastLabelCol = col;
+      }
     }
-    parts.push(sq(x, y, s, t.sq[level(day.contributionCount)], { delay: col * 0.022 + row * 0.01, rx: 2.5 }));
+    parts.push(sq(x, y, s, t.sq[level(day.contributionCount)], { delay: col * 0.014 + row * 0.008, rx: s * 0.2 }));
     if (inLongest(day.date)) {
-      parts.push(`<rect class="lt" x="${r2(x - 1.5)}" y="${r2(y - 1.5)}" width="${s + 3}" height="${s + 3}" rx="3.5" fill="${t.sq[4]}" stroke="${t.glow}" stroke-opacity=".6" stroke-width="1" style="${d(1.6 + lit * step)}"/>`);
+      parts.push(`<rect class="lt" x="${r2(x - 1.5)}" y="${r2(y - 1.5)}" width="${r2(s + 3)}" height="${r2(s + 3)}" rx="${r2(s * 0.25)}" fill="none" stroke="${t.accent}" stroke-width="2" style="${d(1.2 + lit * step)}"/>`);
       lit++;
     }
   });
-  const rx = 36 + 54 * c + 34;
-  const stat = (y, big, label, sub, delay) => [
-    text(rx, y, big, { size: 34, weight: 700, fill: t.text, cls: 'f', delay }),
-    text(rx, y + 26, label, { size: 16, fill: t.accent, cls: 'f', delay }),
-    text(rx, y + 48, sub, { size: 14, fill: t.sub, cls: 'f', delay }),
-  ].join('');
-  parts.push(stat(96, gh.totalContributions.toLocaleString('en-US'), 'contributions this year', `${fmt(days[0].date)} – ${fmt(days.at(-1).date)}`, 0.5));
-  parts.push(stat(186, `${current.len} ${current.len === 1 ? 'day' : 'days'}`, 'current streak', current.len ? `${fmt(current.start)} – ${fmt(current.end)}` : 'starts with the next commit', 0.8));
-  parts.push(stat(276, `${longest.len} ${longest.len === 1 ? 'day' : 'days'}`, 'longest streak', longest.len ? `${fmt(longest.start)} – ${fmt(longest.end)}` : '—', 1.1));
+
+  // Three stats in a row under the graph.
+  const sy = y0 + 7 * c + 44;
+  const colW = (FULL - 72) / 3;
+  const range = (a, b) => `${fmt(a)} – ${fmt(b)}`;
+  const daysLabel = (n) => `${n} ${n === 1 ? 'day' : 'days'}`;
+  [
+    [gh.totalContributions.toLocaleString('en-US'), 'contributions in the last year', range(days[0].date, days.at(-1).date)],
+    [daysLabel(current.len), 'current streak', current.len ? range(current.start, current.end) : 'starts with the next commit'],
+    [daysLabel(longest.len), 'longest streak', longest.len ? range(longest.start, longest.end) : '—'],
+  ].forEach(([big, label, sub], i) => {
+    const x = 36 + i * colW, delay = 0.8 + i * 0.15;
+    if (i) parts.push(`<rect class="f" x="${r2(x - 18)}" y="${sy - 30}" width="1.5" height="92" fill="${t.border}" style="${d(delay)}"/>`);
+    parts.push(text(x, sy + 4, big, { size: 34, weight: 700, fill: t.text, cls: 'f', delay }));
+    parts.push(text(x, sy + 34, label, { size: 16, fill: t.accent, cls: 'f', delay }));
+    parts.push(text(x, sy + 58, sub, { size: 14, fill: t.sub, cls: 'f', delay }));
+  });
   return svg({
-    w: FULL, h: 360, theme, sample: !real,
-    title: `${gh.totalContributions} contributions this year; current streak ${current.len} days; longest streak ${longest.len} days`,
+    w: FULL, h: sy + 90, theme, sample: !real,
+    title: `${gh.totalContributions} contributions in the last year; current streak ${current.len} days; longest streak ${longest.len} days`,
     body: parts.join('\n'),
   });
 }
