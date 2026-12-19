@@ -5,7 +5,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About Aditya Kumar: Most of what I build starts as a small personal annoyance and ends up as something I can hand to someone else. I share what I learn as I learn it, beginner mistakes included."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, React, Vite, Tailwind, Node.js, Express, Electron, MongoDB, Workers, Vercel, Python, C++, HTML, CSS, Git, Figma"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, React, Vite, Tailwind, Node.js, Express, Electron, MongoDB, Workers, Vercel, Python, Gemini, Keras CNN, C++, HTML, CSS, Git, Figma"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub activity in the last 12 months"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages across public repos"></picture>
 
