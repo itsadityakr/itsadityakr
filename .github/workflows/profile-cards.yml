@@ -32,10 +32,12 @@ jobs:
 
       - run: npm ci
 
+      # PROFILE_TOKEN is a read-only personal token, so private contributions count too.
+      # Without it the built-in token is used, which sees public work only.
       - name: Fetch GitHub numbers
         run: node profile/fetch.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Draw the cards
         run: node profile/render.mjs
