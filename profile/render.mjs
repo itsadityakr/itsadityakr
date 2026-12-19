@@ -223,8 +223,8 @@ async function faceGrid() {
       stack.push(kk);
     }
   }
-  // Square crop from the hair to the chin.
-  const crop = { x: 0.14 * W, y: 0.09 * H, s: 0.66 * W };
+  // Square crop around the head, with a little room for the shoulders.
+  const crop = { x: 0.05 * W, y: 0.02 * H, s: 0.84 * W };
   const cell = crop.s / N;
   const cells = [];
   for (let gy = 0; gy < N; gy++) for (let gx = 0; gx < N; gx++) {
