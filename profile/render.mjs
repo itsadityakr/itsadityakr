@@ -355,7 +355,7 @@ function stack(theme) {
   const t = THEMES[theme];
   const parts = [text(36, 52, 'stack', { size: 22, weight: 700, fill: t.text, cls: 'f' })];
   parts.push(text(130, 52, `${config.stack.length} tools I reach for`, { size: 17, fill: t.sub, cls: 'f', delay: 0.1 }));
-  const per = 8, gap = 14, w = (FULL - 72 - gap * (per - 1)) / per, h = 128;
+  const per = Math.ceil(config.stack.length / 2), gap = 14, w = (FULL - 72 - gap * (per - 1)) / per, h = 128;
   config.stack.forEach((s, i) => {
     const x = 36 + (i % per) * (w + gap), y = 80 + Math.floor(i / per) * (h + gap);
     const delay = 0.2 + i * 0.09;

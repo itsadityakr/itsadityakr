@@ -79,6 +79,14 @@
       "icon": "siPython"
     },
     {
+      "name": "Gemini",
+      "icon": "siGooglegemini"
+    },
+    {
+      "name": "Keras CNN",
+      "icon": "siKeras"
+    },
+    {
       "name": "C++",
       "icon": "siCplusplus"
     },
