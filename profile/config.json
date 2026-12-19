@@ -203,11 +203,6 @@
   ],
   "openSource": [
     {
-      "name": "ChronoFlip",
-      "description": "Fullscreen flip clock",
-      "url": "https://github.com/itsadityakr/ChronoFlip"
-    },
-    {
       "name": "Genie AI",
       "description": "AI chat with answer cache",
       "url": "https://github.com/itsadityakr/genie-ai-connect"
