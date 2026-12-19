@@ -15,6 +15,8 @@ if (!token) {
 
 const query = `
 query ($login: String!, $after: String) {
+  viewer { login }
+  rateLimit { limit }
   user(login: $login) {
     followers { totalCount }
     contributionsCollection {
@@ -49,7 +51,7 @@ async function gql(variables) {
   });
   const body = await res.json();
   if (!res.ok || body.errors) throw new Error(`GitHub API: ${res.status} ${JSON.stringify(body.errors || body)}`);
-  return body.data.user;
+  return { ...body.data.user, viewer: body.data.viewer?.login, rateLimit: body.data.rateLimit?.limit };
 }
 
 let after = null;
@@ -88,4 +90,5 @@ const data = {
 
 await mkdir(join(here, 'data'), { recursive: true });
 await writeFile(join(here, 'data', 'github.json'), JSON.stringify(data, null, 2));
+console.log(`Read as: ${first.viewer} (rate limit ${first.rateLimit}/h); private contributions hidden from this token: ${c.restrictedContributionsCount}`);
 console.log(`Saved: ${data.totalContributions} contributions, ${data.repos} public repos, ${Object.keys(languages).length} languages.`);
