@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="120" viewBox="0 0 300 120" role="img" aria-label="RFID Lock: Arduino card door lock">
+<title>RFID Lock: Arduino card door lock</title>
+<style>
+@font-face{font-family:JBM;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAWUABAAAAAACxAAAAU5AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AgRwRCAqJGIcpCywAATYCJANUBCAFhD4HIAwHG90IM6O2g1F6QPZfJPCGUR9X2KLJRDEIE7T8Tkwjn5YXUAzCWQHBMmyDDw7lBv/32BwGT/1+vmf3vtDe0Afgyk4VoAKZ/8ooySauRIpYGAQHSJow/1dn/YU8AHrSQVVHA1Zc0at0VFGH6xN8G99m9wYeicOJvILX3fz3BwBbW82E3MGQ1Ru/APD538/Vf+enazcpZWkt+9v7E3NUEiQ84ZUQOZ3snvDQLMSFRqMSEsfyGswrv4ZviABJAEAJEOIIhiEkSSKkKUUQwKinHhlt6rfCQgKAIgAEMAYyktkHfUVLWD4FYpDnSF+R74eZDthVlihyAhYCgoEAIF6OouzuYwQ6YdZGIqCrdQIAY5vDZRq0yHAAhQSppXDsmJEAXKCZZe7vfwj/PRnQDLL7paCd+gRoJoIgxFGgHAe0oysi0fwsYOFSlpiVQeikkigOQSULgAAOUAlkI+gZQKcimdYll2Aj6giHpfnbA1YCjWRxpGlmBAZM9NAPgRGEk0AhS6EIjiCL46RuWPziguOs00464pCD9tpX2He3nQkA0RRSRIZbgd6hKpBQ8JFqoPxZQCFs14EWQX1LyHVB4hCJpFkymkk0+MaqtKUylaXp/M2SfrqfaqHlJvtwXyq30uwjfs3eR/Pcs9CvUVwhZlEzRZKgoF6GhIktt8Aj8oH3MjHH5ybaJFOXULPQvzrNznovhW+rqbeHXpmMmlhVntCdILb6kn8zNWIRnd1r9tu+nJRDfvts8/c4cJvUPIheH4oPTKwPGi9cI1uMS6eUn93Uj/cTJlpopIjS1Y4gP97rwncXeAg7ntahtDe9D3nIUgAvl8S2fFqHOK88sm2DxavF3A6YO8fcgny33Hq55+ZLd+O9t/k2eNnVzg//V9m2brWO+8eUV7fM4XaB6Uv1QsDYwRwYkqXeHqkUB3eSwf/6ErH/HkxUBuBkomOCHLHGQu4VPdZLbn7wT5i1tXt1vf0cr5nWxU62FzqOHhP0JpWoNwrH4E/CITv7B2SH7Vxn62OhGVdJdKEpZ3H4k8y618lXfBvsMXaY0IiuZfBMfXNtwxdoTEiB5nYfnpTavcZHkPy50GwHLUOCIBol7ZTWqBcF1FVKZztyIViSIMGk77RfTloMIz3atWtn7T9FX1G+eq1upLt8QNAZtZNaQ1vowno0iT4o2MiDA+fI3CcnCfhf0anYzKfI1Xk3dvCZP/G/rGgyl1caG79eI2t0JfaiywQ8FZSvKcMDJqOFhZxZGhW/dQhInyzyQW1spL+5zYdHpTavFpJGWl48htt8u+MhEWM0ijAWVZJGjHcGpdPJ121Frn7a7wgnvMV0E9YaVF3IiHxQk5ieSTMf9Wl1hk4BGbTR77JcGmpXFo9s206Ki8n2bSMwuxMPRCnPWEfSDfQD2ucSzWME0EHB4d5Pl6dnBn+LO/cJ4OmdQ9ua+z+59flXqdUJc94AURQAgd+PbJED0U0bwCzSvgqdAFRPtGgBD/zg0dwUeDGbBj+2Rz0aFNCfBMB7BKhgE3GOEGX3MIcCntU4JEgAZ/g5qIR6nqmUNDdUjsFsVgUMYJ4qQi3jlFF6aTURSFIZDUhQTZUhiX3nLAYMIkqSpXryLMFlR4hHovneUF7KMp7KDSgppZ6EIoUEy9pD2Rw/aldRS0NLczM8XuSYKZoO2FpiryQynzmZP8OpeiW9J6siFTXcVBSLrAuEFiBycTjbDMRCMrSIC9pAVMleCleRPCufzqkaGyP8sH2FQIOsJBsZLLVR3Y7qOaTW/Q+1AMxi/FUpHr4SrAMA) format('woff2')}
+@font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAVwABAAAAAACuAAAAUVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgRwRCAqJFIcRCywAATYCJANUBCAFhCYHIAwHG5sIyC4GYzfNEJtBxCI2TZfT63A63xl8Gg//P63d95PNySRbalc0WRWLoivQtdiM22IEaHSpStElCoeeH/L0X9oxGegy+3C6Qsjvsq4e0i/rBOEkHanzAFE72oQTDwyCiK5n/PmuCet/gHnYkX82pvavZY8SX1b4yjoNgA4IxyzUhJyfByY5yXapcBNyCrU7BmqBv96hQDcgyYVSqFRCt26h1yBEoDKtBHJepDBAkhw6w0GgcgyBMZKruEfSEQjhXNHJK4w/zFBg/7gX9YYgCYGQp1DyCkksXcnTDcZVukiHeRLAHt04bgI3JgIkWjzJsOWFswBeMy+WDQy9wLo10jIPyKv/GqTV9A7mxQuhlDBM0PI7eunrphHg9jMyhKQLw+JkQop+gECCKNJXpBsA6R+QkGEYUwD95/swKwNTr3mTdBCRUtAhdfILieoT68gYeBlBkWO6IrnmikvOOuKw/Q6E8txrdwEaKojOcH3EEdjcfwzENYB4A+PAMHekr3dEHkidYdTYhjgqUba6q6q76GvN1GVjaWhP3+hgWvBkKdgtzImaUIMdMx14VbTtRQkWXx/dl5AafYFew1YeJGtvtLJjPbqZ1amOOqsiRxVX3VXnhtlqUS+xojaUkblacYyrK14h7YfV0e7oYS1AX785R4JURbXVvDCtfI1EdSjQNJKopUZqh3xGdI/LnaBZ9aMce6HGFZZWdITN2oRgOep9jhygn2c4kV5ZKdXXMYsVNaHQs6m2M5E3EdNT6lPtM9gzcFrae8GXoNFttQDpNFsVGstbpzPaThbV4IrrJspbRGik+sLb/Rffzqs/eTt40/F5m5rvvE5XVVamqW7A3re3stCIMZQoUzimKzRSZu9ztA/gmfyBdgdovt2n5Xc4NIsFtgcbhzZGDuk/AnzfZne106D49kUawMd4CIkk/Godb9WcSmvVugB+ice/jAfgd/JV0qrQBs3e5ayGsa2NetWMJOV0u5uiO02x6Z6c0eOs4konTuDNgqV175frFdDWEnXzR3mIFYJRbq7WjzYzwLDPboqwuVt4K3lbuexI02yGveNKMNDSdfZ6NpPeXn2HWiG4Wspc4Ge/m+EvuSpwf0R+kC3hreBJ2GwzfwXfDIonNwVHe8vPnugDzbfZq8yLX686nHzMrl38wfwRGqdpbtXgF072tjaUVZUd6QXl6gx/VUmHSi7UeoJ2/2wHF2e1ifkWaC5FXfyRHmIZMdLDfSIxZdEnLUeUO8RtHWEZTnE5MXwZfwq4Vqf4y9VW/5VVVipMNiwsx/1sjhS3QHPLP5WmTLON+Eg2S4IbZ5uo6TQ0t+vOV1aer4t/DWkVhsLwYLkprAMXQdrNsuzbIEgn8sfhltmdPvZ/EjP7C74/O7KDnP3dk/9jh8uTnfmdUEgg+NPc6cYIbShzHkB4uZFkAZsO1SB3aOrgAwWMdIiouAI0UOxQ9jtc6F8CfIPAiPWU3lIcd75MQu2QTOQtfOVPicO0uzgpfcWZE5bg3CoP7jJJJCwsqxIJuo3iQukr7tOtep/9UFwSFUaKkKKRQvy8zCh+Pt1oMhQaoQ/JL6KfUlREVCtCVEgnE0qffv7edlXgasPFwQFdFSqlYujcxR5DhjDmQCMf+/aDBaJ6TNf3FO3FbOzQV8HQAmocF/Rp9KmFAIoXzU0SQ0OBqL5ZtoYtfbSeWu/RWFh8/KPti5msjVdUGOuAubKemGjE5EnXoXCBUP/RDC9e3GoA) format('woff2')}
+text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+.p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
+.p{transform-origin:center;animation:pop 12s infinite both}
+.f{animation:fade 12s infinite both}
+.fl{transform-origin:center;animation:flip 12s infinite both}
+.dr{animation:drop 12s infinite both}
+.lt{animation:light 12s infinite both}
+.ty{transform-origin:right center;animation:type 12s infinite both}
+.sw{animation:sweep 12s infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
+@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
+</style>
+<rect x="1" y="1" width="298" height="118" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>
+<g class="fl" style="animation-delay:0.51s">
+<rect x="12" y="12" width="276" height="96" rx="14" fill="#131E29" stroke="#0F6597" stroke-width="1.5"/>
+<rect x="32" y="42" width="15" height="15" rx="3" fill="#0D3957"/>
+<rect x="50" y="42" width="15" height="15" rx="3" fill="#0F6597"/>
+<rect x="32" y="60" width="15" height="15" rx="3" fill="#22A1E2"/>
+<rect x="50" y="60" width="15" height="15" rx="3" fill="#6AD7FF"/>
+<text x="86" y="56" font-size="20" font-weight="700" fill="#E6F0F8" text-anchor="start">RFID Lock</text>
+<text x="86" y="82" font-size="14" font-weight="400" fill="#8EA4B8" text-anchor="start">Arduino card door lock</text>
+</g>
+</svg>

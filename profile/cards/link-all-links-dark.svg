@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="120" viewBox="0 0 300 120" role="img" aria-label="All links">
+<title>All links</title>
+<style>
+@font-face{font-family:JBM;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAQoABAAAAAAB/AAAAPMAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AXBEICoN4gx4LGAABNgIkAywEIAWEPgcgDAcbZAbIPgbQQ0yhM/s1korSThOUk3OyW9LBXLM8s3ZREjLDx7N/Nh6+1r733J7ZV7vTH4hQESlwQImMRvIIKlw+8sP/v5+7U2/+Jo5HE3n77q2wRiVkDiFTIoQ4HujX2vu7ZxKaChLJNKKHbpHpew2p+HRC9tA1XSJkvNECK1V3erFx918PsNTng2bcZRJgPlAcyWykvZ3tUlOiCbkahGQ24+s7xhGPOm44AH93S2mq7mqA/3TY+V9YlhGZwBenatagACePAc+FQhiOhbLbanlMGpO6rci90li2tlYLGJAQlkBrnhmqrdFHLI+aqo1TUWfymO0s0AgQQr0QCC/uodJJJzFrzvE1RJXwCgBxlBn80aM9bMqQRqxacYSg4hUBR3McOkqIECWgZYAr1KRFISnTuriDNOn2lQYWltmxxUKYBhINVBsWLlgG8KmGk/HzLm0v2RBP/0+kPtGv6KYu6G9IaKVAL+nsXtb0Yf8+Fn1NhT7aqCmEFM1AoECKMu5A+hCkeWtsAfE5SCg2e9GF0jyvCXF7TTfTcUQy4x8SIbR1pq5M/1SAT4R4RRVk0Ab1uI430A6tAOkVQXiBeGt9Q9W4aZu5Rnlr3lytqVZtTKx5/cc2J+lWjFxU0ThluS6nvDavW48qNL79fgyPqfKi5+Mkud90+fhEVXFpqqMVbb/947e14v3KraxjGmO21k1s5nz3wgOt8CKT3I7e/K3krdq9/bEszoxLHkY8/vzDLxsXvv+cMuV3+R2Vy/bfTrT241YEv78F3mY6PzD+Y+9NXbQ9/n83L+61u7Nn/5bCWo816Ivw3HvkCq3pJ7s7V5i61x/Zpf8sTdtaf4VidtxaI7Nww/PG1GD0hF49/7uV4rLGS+btHr6cv3bO3g4+NjxMhh75t1sXPucn1jVetnD/+P12BMMDrFaqK+r1FdXKcvD3UaCmajrm9oPVIA2MG/o1gTQm9cXZi98yk75zFP/Bby/Xyu6zp48FWVf8gZoEgh+bSOsA03r/jy/ktM6joQvKG/QNrQbPKGrA3wKyu3LelBHofoWE7LZYlA340N+A0MnvkDTxJRQmuQelQfZAnQ4WSTUD9JAFjbSBUhNfQlONVN/cTIUVFBJMdsCEiTiEOxQOg2U6RDFt0mEcmeGEQqaYtgKFYRFhulsUnYFDYSEjDDHCcMP9cVTVkOWYKBMtsGmJ3jsNT+zcolB59IglZIRhluxm1Q2lRnjzNcvoFDwKwYRMZzGxFPqS12/nOpPKsGioofbiYHiWkRk7KSSzhHFn46b6CmrsVRYQKt8Nv1IAAAA=) format('woff2')}
+@font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPsABAAAAAAB8QAAAOQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAXBEICoN4gx8LGAABNgIkAywEIAWEJgcgDAcbOwZRFNEk+yqBh6PWkSGiRGWqBp6EEwemgIFqtdpXWtvPuEK8wG08FPux3u4XRCUkhpBEE57o1glNGyFBp3LnKZ1nDQnxq/30BUlTt4iyUQVA9Yk3c7cpCFOtSlS7vYkt4zDkOMLA4jSQP7LLeWj3EfNiofR9AFWwikZo3aVi//sHNM7/wrK/P1UzlgZwPQx4MIThWDYtDe+2NCZ1W1Gr7dcuClULPsF6Ba1gHbu3WsYSRdorSbGSTMa5kwVaASE0CgG4JNBs9Jzc0un1M6pKeAUI0oJD+ffTMCVDG7H7eEXqvJLjYDjO2E5QVcDLgC5fS1RIZR7mP6vIm5oBNml7HGEvzkDSJGsDcqMD7k3S7alb4lnbILm7+0DO558xqWS0leh12OwNnfuB5HA8zSTXIfQqKoSMTgCBhKjzM3kI5H+QKNCrINCraA20a5Rqkw6EEhldoKfisXpODdcI6/cLuEaIVzqgBfSDRlzgAYOgF0C+kgOXLk00ZjiIJ5Ay4OIknIAiUXgcjhy/lxu6VcAUTEMUHhUDZmAqjsLRMVIH8Fru7ynTlE4e4bAXYGvhA269AyqiCa9RyyVQUxYqJTy8h2dtJxThsWXkvimbWEWgkX3kULtA7llE3N0BeYvyWo4BfYJbj4A8VN95Gtt9IrVWz8v/cpTq07sYFQSqqvIDT8C/9NRtpkR5c74Ugp8r26LqH9qmOLPynfUvUa9AWgbrGQRb7KyWGGgrqSlNl0AAUZajpuAe6OcRkpwXl1MZb2phZOhlHg1SbKcELXNP5UrZL0Lf8EZZkZx04yRwo3x8A7LCM4j4ghCae6XmgjqhV6ikIBfhyUnhxfv7BedH54KekNhWVd0mwstAJaAAoAYk1nauANgCSEOaWKqTA5CWdOuKG06SwP67WqB9auHr9RqB05/P/7c3k48r/Ba1BMEPjfNQ4OrN//pGSx7ik/F59TV+j/fxG/zok4AvELS41ehRfee8QqLFjUKUTfjsV4Mw6h9So89QWPQHpXkGVIadyrVZc4qgVT/UGn2GDq2af6NO1LGNpUyZC8KUCNneuEK+gLjkEocUUyij3WAZtukQSzheuRQtxDJkz5Y9u3YPI/Is+bsbN3bp0FjRxeXvTx5hE7+UlRbZs8MJeR5wd4UH69xTWMRlE+TAlAgwhd9qRUCICW3ftm2+kAhMWbbYWGo7rbttMV1VkI29Zg+EzvfxLh4AAAA=) format('woff2')}
+text{font-family:JBM,ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+.p,.f,.fl,.dr,.ty,.sw,.lt{transform-box:fill-box}
+.p{transform-origin:center;animation:pop 12s infinite both}
+.f{animation:fade 12s infinite both}
+.fl{transform-origin:center;animation:flip 12s infinite both}
+.dr{animation:drop 12s infinite both}
+.lt{animation:light 12s infinite both}
+.ty{transform-origin:right center;animation:type 12s infinite both}
+.sw{animation:sweep 12s infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1.12)}7%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}6%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-36px)}5%{opacity:1;transform:translateY(2px)}7%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+@keyframes light{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}88%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
+@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}34%{opacity:.55}46%{opacity:0;transform:translateX(900px)}100%{opacity:0;transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ty,.sw{display:none}}
+</style>
+<rect x="1" y="1" width="298" height="118" rx="16" fill="#0B121A" stroke="#1C2B3A" stroke-width="2"/>
+<g class="fl" style="animation-delay:0.51s">
+<rect x="12" y="12" width="276" height="96" rx="14" fill="#131E29" stroke="#0F6597" stroke-width="1.5"/>
+<g transform="translate(32 42) scale(1.5)"><path d="m13.73635 5.85251 4.00467-4.11665 2.3248 2.3808-4.20064 4.00466h5.9085v3.30473h-5.9365l4.22865 4.10766-2.3248 2.3338L12.0005 12.099l-5.74052 5.76852-2.3248-2.3248 4.22864-4.10766h-5.9375V8.12132h5.9085L3.93417 4.11666l2.3248-2.3808 4.00468 4.11665V0h3.4727zm-3.4727 10.30614h3.4727V24h-3.4727z" fill="#43E55E"/></g>
+<text x="86" y="67" font-size="20" font-weight="700" fill="#E6F0F8" text-anchor="start">All links</text>
+</g>
+</svg>

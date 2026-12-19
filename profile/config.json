@@ -1,0 +1,240 @@
+{
+  "username": "itsadityakr",
+  "fullName": "Aditya Kumar",
+  "headerName": "ADITYA",
+  "role": "Web developer · Windows tinkerer",
+  "tagline": "perpetual beginner, out loud",
+  "location": "North East India",
+  "avatar": "avatar.png",
+  "about": {
+    "whoami": "Aditya Kumar · web developer · windows tinkerer",
+    "lines": [
+      "Most of what I build starts as a small personal annoyance",
+      "and ends up as something I can hand to someone else.",
+      "I share what I learn as I learn it, beginner mistakes included."
+    ],
+    "log": [
+      {
+        "message": "ship NorCast: share and control a Windows PC from anywhere",
+        "date": "Dec 2026"
+      },
+      {
+        "message": "move five backends to Cloudflare Workers",
+        "date": "Dec 2026"
+      },
+      {
+        "message": "launch Worcade, a 3D office under the real sky",
+        "date": "Oct 2026"
+      },
+      {
+        "message": "build small Windows tools after work, one evening at a time",
+        "date": "2026"
+      }
+    ],
+    "funFact": "I don't need coffee."
+  },
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Vite",
+      "icon": "siVite"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "siExpress"
+    },
+    {
+      "name": "Electron",
+      "icon": "siElectron"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "siMongodb"
+    },
+    {
+      "name": "Workers",
+      "icon": "siCloudflareworkers"
+    },
+    {
+      "name": "Vercel",
+      "icon": "siVercel"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "HTML",
+      "icon": "siHtml5"
+    },
+    {
+      "name": "CSS",
+      "icon": "siCss"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Figma",
+      "icon": "siFigma"
+    }
+  ],
+  "projects": [
+    {
+      "name": "NorCast",
+      "url": "https://norcast.vercel.app",
+      "description": "Share a Windows PC's screen and control it from anywhere, with a Windows app and an Android app.",
+      "language": "JavaScript",
+      "tags": [
+        "remote",
+        "windows",
+        "android"
+      ]
+    },
+    {
+      "name": "Worcade",
+      "url": "https://worcade.vercel.app",
+      "description": "A 3D open-plan office in the browser, under the real sky and weather where you open it.",
+      "language": "JavaScript",
+      "tags": [
+        "three.js",
+        "react",
+        "3d"
+      ]
+    },
+    {
+      "name": "Duet Code",
+      "url": "https://duet-code.vercel.app",
+      "description": "Real-time collaborative code rooms with join codes, live previews and a minimal UI.",
+      "language": "JavaScript",
+      "tags": [
+        "realtime",
+        "workers",
+        "rooms"
+      ]
+    },
+    {
+      "name": "RunPad",
+      "url": "https://runpad.vercel.app",
+      "description": "Run code in 11 languages in shareable rooms, with saved files and a run history.",
+      "language": "JavaScript",
+      "tags": [
+        "code runner",
+        "rooms",
+        "judge0"
+      ]
+    },
+    {
+      "name": "Equation Lab",
+      "url": "https://designeqn.vercel.app",
+      "description": "Write maths formulas and watch them render instantly as you type.",
+      "language": "JavaScript",
+      "tags": [
+        "maths",
+        "formulas",
+        "react"
+      ]
+    },
+    {
+      "name": "QR Studio",
+      "url": "https://makeqrnow.vercel.app",
+      "description": "Make a QR code, pick its colours, size and error correction, and download it as PNG.",
+      "language": "JavaScript",
+      "tags": [
+        "qr",
+        "design",
+        "react"
+      ]
+    }
+  ],
+  "windowsTools": [
+    {
+      "name": "Me Not AFK",
+      "description": "Keeps your screen on and your status green"
+    },
+    {
+      "name": "Shut Me Down",
+      "description": "Shutdown, sleep or lock on a timer"
+    },
+    {
+      "name": "Context Menu Tool",
+      "description": "Your own right-click menu, no regedit"
+    },
+    {
+      "name": "Control Deck",
+      "description": "Your phone as a PC remote over WiFi"
+    },
+    {
+      "name": "Tubio",
+      "description": "YouTube to video or audio, whole playlists too"
+    },
+    {
+      "name": "Luma Cut",
+      "description": "Cut clips from any video, up to 4K"
+    }
+  ],
+  "openSource": [
+    {
+      "name": "ChronoFlip",
+      "description": "Fullscreen flip clock",
+      "url": "https://github.com/itsadityakr/ChronoFlip"
+    },
+    {
+      "name": "Genie AI",
+      "description": "AI chat with answer cache",
+      "url": "https://github.com/itsadityakr/genie-ai-connect"
+    },
+    {
+      "name": "Hand Gesture",
+      "description": "CNN wheelchair control",
+      "url": "https://github.com/itsadityakr/hand-gesture-recognition-cnn"
+    },
+    {
+      "name": "RFID Lock",
+      "description": "Arduino card door lock",
+      "url": "https://github.com/itsadityakr/rfid-secured-door-lock"
+    }
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/itsadityakr/"
+    },
+    {
+      "name": "Discord",
+      "icon": "siDiscord",
+      "url": "https://discord.com/invite/uJ9arPB6xH"
+    },
+    {
+      "name": "Email",
+      "icon": "siGmail",
+      "url": "mailto:itsadityakr27.services@gmail.com"
+    },
+    {
+      "name": "All links",
+      "icon": "siLinktree",
+      "url": "https://linktr.ee/itsadityakr27"
+    }
+  ]
+}
